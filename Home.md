@@ -10,9 +10,7 @@
 ## Page
 - [Home](https://github.com/uhj1993/DB_Portfolio/wiki)
 - 기획
-  - [기획서](#)
-  - [작업 목록](#)
-  - [데이터베이스 구조](#)
+  - [기획서](https://github.com/uhj1993/DB_Portfolio/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - 설계
   - [DB structure](https://github.com/uhj1993/DB_Portfolio/wiki/DB-structure)
   - [DEVELOP PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/DEVELOP-PAGE-%EC%84%A4%EA%B3%84)
