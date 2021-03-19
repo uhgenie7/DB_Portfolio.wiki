@@ -6,7 +6,7 @@
   - [데이터베이스 구조](#)
   - [시퀸스 다이어그램](#)
 - 설계
-  - [DB structure](https://github.com/connect-foundation/2019-07/wiki/code-convention)
+  - [DB structure](https://github.com/uhj1993/DB_Portfolio/wiki/DB-structure)
   - [전체 구조 설계](https://github.com/connect-foundation/2019-07/wiki/living-rule)
   - [DEVELOP PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/commit-convention)
   - [WEB PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
