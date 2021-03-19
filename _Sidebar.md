@@ -11,7 +11,7 @@
   - [DEVELOP PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/DEVELOP-PAGE-%EC%84%A4%EA%B3%84)
   - [WEB PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/WEB-PAGE-%EC%84%A4%EA%B3%84)
   - [APP PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/APP-PAGE-%EC%84%A4%EA%B3%84)
-  - [QNA PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
+  - [QNA PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/QNA-PAGE-%EC%84%A4%EA%B3%84)
   - [ADMIN PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [화면설계](https://github.com/connect-foundation/2019-07/wiki/branch-strategy)
   - [네이밍 룰](https://github.com/connect-foundation/2019-07/wiki/code-convention)
