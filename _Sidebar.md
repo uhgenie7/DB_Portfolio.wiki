@@ -9,7 +9,7 @@
   - [DB structure](https://github.com/uhj1993/DB_Portfolio/wiki/DB-structure)
   - [전체 구조 설계](https://github.com/connect-foundation/2019-07/wiki/living-rule)
   - [DEVELOP PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/DEVELOP-PAGE-%EC%84%A4%EA%B3%84)
-  - [WEB PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
+  - [WEB PAGE 설계](https://github.com/uhj1993/DB_Portfolio/wiki/WEB-PAGE-%EC%84%A4%EA%B3%84)
   - [APP PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [QNA PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
   - [ADMIN PAGE 설계](https://github.com/connect-foundation/2019-07/wiki/code-convention)
